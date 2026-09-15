@@ -8,6 +8,15 @@ You can also find all my publications on [Google Scholar](https://scholar.google
 
 ## 2026
 
+#### jbDATA — A Collaborative Framework for Automatic Curation and Creation of a Dataset for AI Functions in Autonomous Driving
+Nowzad, A., Schötz, M., Königshof, H., Aufschläger, R., Bally, F., Bogdoll, D., Heinrich, M., Huang, W., Karunakaran, D. K., Kraft, E., Polley, R., Reis, P., Rösch, K., Schlauch, C., Schöll, M. K., Schörner, P., Sigl, C., Stiehm, T., Szabados, P., Weber, S., Yao, Y., Zajusch, T., & Klein, N. *Second Workshop on Curated Data for Efficient Learning (CDEL), ECCV 2026*.
+
+<div class="pub-links">
+<a class="pub-link pub-link--paper" href="https://openreview.net/pdf?id=Z0kvtOVFE0" target="_blank"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper</a>
+<a class="pub-link pub-link--website" href="https://openreview.net/forum?id=Z0kvtOVFE0" target="_blank"><i class="fas fa-link" aria-hidden="true"></i>OpenReview</a>
+<a class="pub-link pub-link--poster" href="https://curateddata.github.io/assets/posters/cdel2026-25-jbdata-a-collaborative-framework-for-automatic-c.pdf" target="_blank"><i class="fas fa-file-powerpoint" aria-hidden="true"></i>Poster</a>
+</div>
+
 #### Towards Context-Aware Image Anonymization with Multi-Agent Reasoning
 Aufschläger, R., Folz, J., Savaliya, G., Vidanalage, M. D., Heigl, M., & Schramm, M. *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops*, 2026, pp. 11114–11123.
 
