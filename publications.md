@@ -22,6 +22,7 @@ Aufschläger, R., Folz, J., Savaliya, G., Vidanalage, M. D., Heigl, M., & Schram
 
 <div class="pub-links">
 <a class="pub-link pub-link--paper" href="https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/papers/Aufschlager_Towards_Context-Aware_Image_Anonymization_with_Multi-Agent_Reasoning_CVPRW_2026_paper.pdf" target="_blank"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper</a>
+<a class="pub-link pub-link--code" href="https://github.com/RAufschlaeger/CAIAMAR" target="_blank"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
 <a class="pub-link pub-link--poster" href="{{ '/data/CVPRW26_grail-v_robert_aufschlaeger.pdf' | relative_url }}" target="_blank"><i class="fas fa-file-powerpoint" aria-hidden="true"></i>Poster</a>
 <a class="pub-link pub-link--supp" href="https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/supplemental/Aufschlager_Towards_Context-Aware_Image_CVPRW_2026_supplemental.zip" target="_blank"><i class="fas fa-file-archive" aria-hidden="true"></i>Supp</a>
 </div>
