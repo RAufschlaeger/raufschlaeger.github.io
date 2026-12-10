@@ -15,11 +15,6 @@ Since March 2024, I have also been a freelance lecturer for the "AI Project"
 course in the Artificial Intelligence Bachelor's program at THD, teaching the
 course each year from 2024 to 2026.
 
-I also contribute to open source, for example to
-[Halewise](https://github.com/J4k3117/halewise), a self-hosted health companion
-that brings training, nutrition and body-weight data together in one place,
-with an AI coach that can read and log entries and help build plans.
-
 Previously:
 
 - **Sept–Nov 2022:** Teacher trainee (Referendariat) in Computer Science and
@@ -59,3 +54,8 @@ Previously:
   re-identification risk, agentic/multimodal AI and privacy-preserving enhancing technologies.
 - See my [teaching](./teaching.html) for supervised projects, theses, and courses
   at the Deggendorf Institute of Technology.
+
+I also contribute to open source, for example to
+[Halewise](https://github.com/J4k3117/halewise), a self-hosted health companion
+that brings training, nutrition and body-weight data together in one place,
+with an AI coach that can read and log entries and help build plans.
