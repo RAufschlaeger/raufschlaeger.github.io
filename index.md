@@ -22,8 +22,7 @@ traffic.
 
 My publication-based dissertation is titled *Privacy-Enhancing Technologies for
 the Generation of Open Data in a Multimodal Text and Image Context*. It is
-supervised by Prof. Dr. Michael Heigl, director of ISACS, and Prof. Dr. Martin
-Schramm.
+supervised by Prof. Dr. Michael Heigl and Prof. Dr. Martin Schramm.
 
 Since March 2024, I have also been a freelance lecturer for the "AI Project"
 course in the Artificial Intelligence Bachelor's program at THD, teaching the
