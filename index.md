@@ -5,14 +5,25 @@ class: about
 ---
 
 I am a Research Assistant and Doctoral Student at the **Deggendorf Institute of
-Technology (THD)**, based at the **Institute ISACS**. I have been working at THD
-since December 2022 and started my PhD studies in 2024. I have a background in
+Technology (THD)**, based at the **Institute for Secure, Autonomous and Connected
+Systems (ISACS)**. I have been working at THD since December 2022 and started my
+PhD studies in 2024. I have a background in
 Mathematics and Computer Science. My work sits at the intersection of privacy
 and machine learning, covering both AI for cybersecurity and the security of AI
 systems. I focus on keeping data useful while protecting individuals.
 
+I am part of the research group
+[Digital Security and Trustworthy Technologies](https://www.th-deg.de/research-groups/disect).
+Together with industrial and academic partners, the group conducts applied
+research on protecting industrial automation, critical infrastructures, vehicles
+and other embedded systems against cyber threats. Its work covers protection,
+detection and reaction, including AI-based detection of attacks in network
+traffic.
+
 My publication-based dissertation is titled *Privacy-Enhancing Technologies for
-the Generation of Open Data in a Multimodal Text and Image Context*.
+the Generation of Open Data in a Multimodal Text and Image Context*. It is
+supervised by Prof. Dr. Michael Heigl, director of ISACS, and Prof. Dr. Martin
+Schramm.
 
 Since March 2024, I have also been a freelance lecturer for the "AI Project"
 course in the Artificial Intelligence Bachelor's program at THD, teaching the
