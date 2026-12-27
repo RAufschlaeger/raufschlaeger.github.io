@@ -29,6 +29,24 @@ nav:
   - title: Teaching
     url: /teaching.html
 
+# --- German version (pages in de/) ---------------------------------------------
+# Overrides for the texts above; anything not listed here is shared.
+de:
+  description: >-
+    Forschung und Promotion an der Technischen Hochschule Deggendorf zu
+    datenschutzfreundlichem maschinellem Lernen, offenen Daten und
+    synthetischen Daten.
+  bio: "Forschung und Promotion zu Datenschutz und maschinellem Lernen."
+  employer: "Technische Hochschule Deggendorf"
+  location: "Deggendorf, Deutschland"
+  nav:
+    - title: Über mich
+      url: /de/
+    - title: Publikationen
+      url: /de/publications.html
+    - title: Lehre
+      url: /de/teaching.html
+
 # --- Build --------------------------------------------------------------------
 markdown: kramdown
 kramdown:
@@ -39,3 +57,8 @@ defaults:
       path: ""
     values:
       layout: default
+      lang: en
+  - scope:
+      path: "de"
+    values:
+      lang: de

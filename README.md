@@ -10,8 +10,12 @@ remote theme required.
 - **Profile / sidebar & navigation:** `_config.yml` (`author:` and `nav:`).
   Add your `email`, `orcid`, and `scholar` values to make those links appear.
 - **About page:** `index.md`
-- **Publications:** `publications.md`
+- **Publications:** `_includes/publications.md` (one list, shared by both languages)
 - **Teaching:** `teaching.md`
+- **German version:** `de/index.md` and `de/teaching.md` are translations, so
+  change them together with the English page. German sidebar and navigation texts
+  are in `_config.yml` under `de:`. Keep the `{#education}` and
+  `{#selected-publications}` heading ids, the styling depends on them.
 - **BibTeX:** one file per publication in `data/bib/`
 - **CV:** source in `_cv/cv.tex` (not published); build with `xelatex` and copy the
   PDF to `data/CV_Robert_Aufschlaeger.pdf`

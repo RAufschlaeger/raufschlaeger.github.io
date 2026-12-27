@@ -96,7 +96,7 @@
     let level = 0, goal = 0, timer = 0;
     button.type = 'button';
     button.className = 'avatar';
-    button.setAttribute('aria-label', 'Pixelate portrait');
+    button.setAttribute('aria-label', document.documentElement.lang === 'de' ? 'Porträt verpixeln' : 'Pixelate portrait');
     button.setAttribute('aria-pressed', 'false');
     canvas.width = canvas.height = 372;
     img.replaceWith(button);
@@ -158,7 +158,7 @@
   /* --- Click ripple on buttons, navigation and clickable cards --- */
   document.addEventListener('pointerdown', (e) => {
     if (calm.matches || e.button !== 0) return;
-    const host = e.target.closest('.pub-link, .site-nav a, .page--about #selected-publications + ul > li');
+    const host = e.target.closest('.pub-link, .site-nav a, .lang-switch a, .page--about #selected-publications + ul > li');
     if (!host) return;
     const r = host.getBoundingClientRect();
     const dot = document.createElement('span');
