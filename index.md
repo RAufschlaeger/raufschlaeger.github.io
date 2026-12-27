@@ -6,10 +6,10 @@ class: about
 
 I am a Research Assistant and Doctoral Student at the **Deggendorf Institute of
 Technology (THD)**, based at the **Institute ISACS**. I have a background in
-Mathematics and Computer Science, and my work sits at the intersection of
-privacy and machine learning — AI for Cyber-Security and Cyber-Security for AI
-— with a focus on making data useful while keeping individuals protected. I
-started my PhD studies in 2024.
+Mathematics and Computer Science. My work sits at the intersection of privacy
+and machine learning, covering both AI for cybersecurity and the security of AI
+systems. I focus on keeping data useful while protecting individuals. I started
+my PhD studies in 2024.
 
 Since March 2024, I have also been a freelance lecturer for the "AI Project"
 course in the Artificial Intelligence Bachelor's program at THD, teaching the
@@ -34,7 +34,7 @@ Previously:
   Operations in Deep Convolutional Neural Networks*.
 - **M.Sc. Computational Mathematics**, University of Passau, 2019–2021. Focus
   module group: Analysis, Numerics and Approximation Theory.
-- **B.Sc. Mathematics**, University of Passau, 2015-2019, subsidiary subject: Informatics.
+- **B.Sc. Mathematics**, University of Passau, 2015–2019, subsidiary subject: Informatics.
 
 ## Research interests
 
@@ -51,7 +51,7 @@ Previously:
 ## More
 
 - See my [publications](./publications.html) for recent papers on anonymization,
-  re-identification risk, agentic/multimodal AI and privacy-preserving enhancing technologies.
+  re-identification risk, agentic/multimodal AI and privacy-enhancing technologies.
 - See my [teaching](./teaching.html) for supervised projects, theses, and courses
   at the Deggendorf Institute of Technology.
 
