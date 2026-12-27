@@ -39,11 +39,12 @@
   --shadow-sm:   0 1px 2px rgba(26, 26, 26, 0.06);
   --shadow-md:   0 8px 20px rgba(26, 26, 26, 0.08);
   --max:         1200px;
+  --band:        160px;
 
   --font-serif: "Computer Modern Serif", "STIX Two Text", "Times New Roman", Georgia, serif;
 }
 
-* { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
 
@@ -68,8 +69,6 @@ img { max-width: 100%; height: auto; }
   top: 0;
   z-index: 20;
   background: var(--grey-900);
-  border-bottom: 3px solid var(--blue-700);
-  box-shadow: 0 2px 12px rgba(26, 26, 26, 0.2);
 }
 .masthead__inner {
   max-width: var(--max);
@@ -136,7 +135,7 @@ img { max-width: 100%; height: auto; }
   border-radius: 50%;
   padding: 4px;
   background: linear-gradient(135deg, var(--blue-500), var(--blue-900));
-  box-shadow: 0 0 0 6px var(--blue-50), 0 6px 18px rgba(2, 132, 199, 0.25);
+  box-shadow: 0 0 0 6px var(--blue-50), 0 6px 18px rgba(138, 31, 17, 0.22);
 }
 .author__name {
   font-size: 1.2rem;
@@ -192,12 +191,16 @@ img { max-width: 100%; height: auto; }
 .main-content { flex: 1 1 auto; min-width: 0; }
 
 .page__title {
-  font-size: 1.95rem;
+  /* sits on the mosaic band, so it fills the band's remaining height */
+  display: flex;
+  align-items: center;
+  min-height: calc(var(--band) - 2.5rem);
+  padding-bottom: 1.5rem;
+  font-size: 2.6rem;
+  line-height: 1.1;
   font-weight: 700;
-  color: var(--heading);
-  margin: 0 0 1.5rem;
-  padding-bottom: 0.7rem;
-  border-bottom: 3px solid var(--blue-500);
+  color: #fff;
+  margin: 0 0 1.75rem;
   letter-spacing: -0.015em;
 }
 
@@ -205,11 +208,12 @@ img { max-width: 100%; height: auto; }
   font-size: 1.3rem;
   font-weight: 700;
   color: var(--heading);
-  margin: 2.25rem 0 1rem;
-  padding: 0.5rem 1rem;
-  border-left: 5px solid var(--blue-500);
-  background: var(--blue-50);
-  border-radius: 0 8px 8px 0;
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.45rem;
+  /* short red rule running into a hairline */
+  background:
+    linear-gradient(var(--blue-700), var(--blue-700)) left bottom / 3rem 3px no-repeat,
+    linear-gradient(var(--border), var(--border)) left bottom / 100% 1px no-repeat;
 }
 .page__content h3 {
   font-size: 1.1rem;
@@ -230,7 +234,7 @@ img { max-width: 100%; height: auto; }
 .page__content strong { color: var(--grey-900); }
 
 /* Research-interest / quick-link chips on the About page */
-.tag-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.page__content .tag-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .tag-list li {
   border-radius: 999px;
   padding: 0.35rem 0.95rem;
@@ -341,4 +345,203 @@ img { max-width: 100%; height: auto; }
     margin: 0 auto;
   }
   .author__links { display: inline-block; text-align: left; }
+  .masthead__inner { padding-top: 0.6rem; padding-bottom: 0.5rem; }
+  .site-nav { margin-left: -0.9rem; }
+  /* the profile card covers the band here, so the title sits on paper */
+  .page__title { min-height: 0; padding: 0; font-size: 2.1rem; color: var(--heading); margin-bottom: 1rem; }
 }
+
+/* ---------------------------------------------------------------------------
+   Visual effects (behaviour in assets/js/effects.js). Everything here is
+   decoration: the page reads the same without JavaScript or motion.
+--------------------------------------------------------------------------- */
+
+/* Mosaic band behind the page title */
+.mosaic {
+  height: var(--band);
+  margin-bottom: calc(-1 * var(--band));
+  background: var(--grey-900);
+  overflow: hidden;
+}
+.mosaic canvas { display: block; width: 100%; height: 100%; }
+.page-wrapper { position: relative; }
+
+/* Links in running text: underline grows from the left */
+.page__content p a:not(.pub-link),
+.page__content li a,
+.site-footer a {
+  background: linear-gradient(currentColor, currentColor) left 100% / 0 1px no-repeat;
+  transition: background-size 0.25s ease, color 0.15s ease;
+}
+.page__content p a:not(.pub-link):hover,
+.page__content li a:hover,
+.site-footer a:hover { text-decoration: none; background-size: 100% 1px; }
+
+:focus-visible { outline: 2px solid var(--blue-500); outline-offset: 3px; border-radius: 4px; }
+.masthead :focus-visible { outline-color: #fff; }
+
+/* Portrait: click to pixelate */
+.avatar {
+  position: relative;
+  display: inline-block;
+  padding: 0;
+  border: 0;
+  background: none;
+  border-radius: 50%;
+  line-height: 0;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+.avatar:focus-visible { border-radius: 50%; outline-offset: 9px; }
+.avatar canvas {
+  position: absolute;
+  inset: 4px;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
+  border-radius: 50%;
+  visibility: hidden;
+}
+.avatar canvas.on { visibility: visible; }
+.avatar:active { transform: scale(0.96); }
+
+/* Sidebar links */
+.author__links li i { transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease; }
+.author__links a { flex: 1; }
+
+/* About page: career and education as timelines */
+.page--about .page__content > p + ul,
+.page--about #education + ul {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+.page--about .page__content > p + ul li,
+.page--about #education + ul li {
+  position: relative;
+  margin: 0;
+  padding: 0.4rem 0 0.4rem 1.75rem;
+}
+.page--about .page__content > p + ul li::before,
+.page--about #education + ul li::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+.page--about .page__content > p + ul li:first-child::before,
+.page--about #education + ul li:first-child::before { top: 1.1rem; }
+.page--about .page__content > p + ul li:last-child::before,
+.page--about #education + ul li:last-child::before { bottom: auto; height: 1.1rem; }
+/* square markers, like single mosaic tiles */
+.page--about .page__content > p + ul li::after,
+.page--about #education + ul li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.95rem;
+  width: 11px;
+  height: 11px;
+  background: var(--bg-page);
+  border: 2px solid var(--blue-700);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Cards: selected publications (About) and all entries (Publications) */
+.page--about #selected-publications + ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 1rem;
+}
+.page--about #selected-publications + ul li {
+  margin: 0;
+  padding: 1.1rem 1.25rem;
+}
+.page--about #selected-publications + ul li,
+.pub-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+/* the whole selected-publication card opens the paper; other links stay on top */
+.page--about #selected-publications + ul li strong a::after { content: ""; position: absolute; inset: 0; }
+.page--about #selected-publications + ul li > a { position: relative; z-index: 1; }
+
+.page--publications .pub-card { margin: 0 0 1.35rem; }
+.page--publications .page__content .pub-card > * {
+  position: relative;
+  margin: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Soft light that follows the pointer across a card */
+.glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(260px circle at var(--x, 50%) var(--y, 50%), rgba(184, 57, 15, 0.11), transparent);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+/* Buttons and chips */
+.pub-link, .site-nav a { position: relative; overflow: hidden; }
+.pub-link { transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease; }
+.pub-link:active, .site-nav a:active { transform: scale(0.95); }
+.tag-list li { transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease; }
+
+/* Click ripple */
+.ripple {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.25;
+  pointer-events: none;
+  animation: ripple 0.55s ease-out forwards;
+}
+@keyframes ripple { to { transform: scale(60); opacity: 0; } }
+
+/* Hover effects only where there is a real pointer (avoids stuck states on touch) */
+@media (hover: hover) {
+  .avatar:hover { transform: scale(1.04); }
+  .author__links a:hover i { transform: scale(1.12) rotate(-6deg); }
+  .page--about .page__content > p + ul li:hover::after,
+  .page--about #education + ul li:hover::after { background: var(--blue-700); transform: rotate(45deg); }
+  .page--about #selected-publications + ul li:hover,
+  .pub-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--blue-500);
+    box-shadow: 0 12px 26px rgba(26, 26, 26, 0.12);
+  }
+  .glow:hover::before { opacity: 1; }
+  .pub-link:hover { transform: translateY(-2px); }
+  .pub-link:hover:active { transform: scale(0.95); }
+  .tag-list li:hover { background: var(--blue-900); color: #fff; transform: translateY(-2px); }
+}
+
+/* Cross-fade between pages in browsers that support it */
+@view-transition { navigation: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .avatar, .avatar:hover, .avatar:active, .pub-link, .pub-link:hover, .pub-link:active, .site-nav a:active,
+  .tag-list li:hover, .pub-card:hover, .author__links a:hover i,
+  .page--about #selected-publications + ul li:hover { transform: none !important; }
+  @view-transition { navigation: none; }
+}
+@media print { .mosaic { display: none; } .page__title { color: var(--heading); } }
