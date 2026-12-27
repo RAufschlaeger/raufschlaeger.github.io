@@ -12,6 +12,10 @@ remote theme required.
 - **About page:** `index.md`
 - **Publications:** `publications.md`
 - **Teaching:** `teaching.md`
+- **BibTeX:** one file per publication in `data/bib/`
+- **CV:** source in `_cv/cv.tex` (not published); build with `xelatex` and copy the
+  PDF to `data/CV_Robert_Aufschlaeger.pdf`
+- **Fonts and icons:** self-hosted in `assets/fonts/` and `assets/fontawesome/`
 - **Layout / styling:** `_layouts/default.html`, `assets/css/style.css`
 
 ## Testing locally, before committing

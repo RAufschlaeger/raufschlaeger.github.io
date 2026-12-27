@@ -310,6 +310,8 @@ img { max-width: 100%; height: auto; }
 .pub-link--website:hover  { background: #6d28d9; color: #fff; }
 .pub-link--doi      { color: var(--grey-700); border-color: var(--grey-300); background: var(--grey-50); }
 .pub-link--doi:hover      { background: var(--grey-700); color: #fff; }
+.pub-link--bib      { color: var(--grey-700); border-color: var(--grey-300); background: var(--grey-50); }
+.pub-link--bib:hover      { background: var(--grey-700); color: #fff; }
 .pub-link--supp     { color: #0e7490; border-color: #a5f3fc; background: #ecfeff; }
 .pub-link--supp:hover     { background: #0e7490; color: #fff; }
 

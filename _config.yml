@@ -11,14 +11,12 @@ lang: en
 author:
   name: Robert Aufschläger
   avatar: "1729421334786.jpg"
-  bio: >-
-    Research assistant & doctoral student at the Deggendorf Institute of
-    Technology, with a Mathematics / Computer Science background. Interested in
-    Privacy-Enhancing Technologies, Agentic AI, Open Data, and Synthetic Data.
+  bio: "Research assistant & doctoral student working on privacy and machine learning."
   employer: "Deggendorf Institute of Technology"
   location: "Deggendorf, Germany"
   email: "robert.aufschlaeger@th-deg.de"
   github: "raufschlaeger"
+  cv: "/data/CV_Robert_Aufschlaeger.pdf"
   orcid: "0009-0004-0986-3504"    # ORCID iD only, e.g. 0000-0000-0000-0000
   scholar: "IHNGbV8AAAAJ"         # Google Scholar user id only (the ?user=... value)
 

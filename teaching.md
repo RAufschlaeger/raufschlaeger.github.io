@@ -2,6 +2,9 @@
 layout: default
 title: Teaching
 class: teaching
+description: >-
+  AI project courses, student projects and theses supervised by Robert
+  Aufschläger at the Deggendorf Institute of Technology.
 ---
 
 Supervised student projects, theses, and courses at the Deggendorf Institute of
@@ -59,4 +62,4 @@ year from 2024 to 2026.
 
 ---
 
-*Module handbooks:* [KI Bachelor](https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/Modulhandbuecher/modulhandbuch_ki_bachelor_2022.pdf) &middot; [AIN Bachelor](https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/Modulhandbuecher/modulhandbuch-ain-bachelor%20ws23-24.pdf)
+*Module handbooks:* [KI Bachelor](https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/Modulhandbuecher/modulhandbuch_ki_bachelor_2022.pdf) &middot; [AIN Bachelor](https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/Modulhandbuecher/modulhandbuch-ain-b-ws25-26.pdf)

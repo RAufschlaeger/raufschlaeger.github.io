@@ -1,0 +1,92 @@
+% Build: xelatex -output-directory=<tmp> cv.tex, then copy the PDF to
+% data/CV_Robert_Aufschlaeger.pdf
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=2cm,vmargin=1.4cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{array}
+\usepackage[hidelinks,pdftitle={CV - Robert Aufschläger},pdfauthor={Robert Aufschläger}]{hyperref}
+
+\definecolor{accent}{HTML}{8A1F11}
+\hypersetup{colorlinks=true,urlcolor=accent}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\newcommand{\entry}[2]{%
+  \begin{tabular}[t]{@{}>{\raggedright\arraybackslash}p{3.4cm}@{\hspace{0.4cm}}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-3.8cm\relax}@{}}
+  #1 & #2
+  \end{tabular}\par\vspace{3pt}}
+\newcommand{\me}{\textbf{Aufschläger, R.}}
+
+\begin{document}
+
+{\LARGE\bfseries Robert Aufschläger}\par\vspace{4pt}
+Research Assistant and Doctoral Student, Deggendorf Institute of Technology (THD)\par\vspace{2pt}
+\href{https://raufschlaeger.github.io}{raufschlaeger.github.io} \textbar{}
+\href{https://github.com/RAufschlaeger}{GitHub} \textbar{}
+\href{https://www.linkedin.com/in/robert-aufschlaeger}{LinkedIn} \textbar{}
+\href{https://orcid.org/0009-0004-0986-3504}{ORCID} \textbar{}
+\href{https://scholar.google.com/citations?user=IHNGbV8AAAAJ}{Google Scholar}
+
+\section{Profile}
+Research assistant and doctoral student at Deggendorf Institute of Technology (THD) with a background in Mathematics and Computer Science (Master's focus: \emph{Intelligent Technical Systems}). Research interests: privacy-enhancing technologies, AI security, multimodal (image/text) data processing, sensor-based data processing, open and synthetic data, and agentic AI.
+
+\section{Education}
+\entry{2024 -- present}{\textbf{Dr.-Ing. (publication-based)}, Promotionszentrum DigiTech, Deggendorf Institute of Technology (THD)\newline
+  Dissertation: ``Privacy-Enhancing Technologies for the Generation of Open Data in a Multimodal Text and Image Context''; doctoral colloquium completed}
+\entry{Apr 2019 -- Jul 2021}{\textbf{M.Sc. Computational Mathematics}, University of Passau}
+\entry{2020 -- 2021}{\textbf{M.Sc. Computer Science (Focus: Intelligent Technical Systems)}, University of Passau}
+\entry{Apr 2015 -- Mar 2019}{\textbf{B.Sc. Mathematics (Minor: Computer Science)}, University of Passau}
+\entry{Oct 2014 -- Mar 2015}{\textbf{B.Eng. Mechanical Engineering} (1 semester), Deggendorf Institute of Technology (THD)}
+
+\section{Practical Experience}
+\entry{Mar 2024 -- present}{\textbf{Freelance Lecturer}, Deggendorf Institute of Technology (THD)\newline
+  ``AI Project'' course, Artificial Intelligence Bachelor's program}
+\entry{Dec 2022 -- present}{\textbf{Research Assistant}, Institute ISACS, Deggendorf Institute of Technology (THD)\newline
+  Joint projects ``EAsyAnon -- Recommendation and Audit System for Anonymization'' (BMBF/EU) and ``just better DATA -- Efficient and Highly Accurate Data Generation for AI Applications in Autonomous Driving'' (BMWE; consortium led by AUMOVIO (formerly Continental Automotive), partners incl. Valeo and Mercedes-Benz; application field: ADAS/environment sensor data)}
+\entry{Sep 2022 -- Nov 2022}{\textbf{Preparatory Service for Teaching (Gymnasium, Computer Science/Math)}, Erasmus-Grasser-Gymnasium Munich}
+\entry{May 2021 -- Aug 2022}{\textbf{Research Assistant}, \href{https://www.forwiss.uni-passau.de/en/}{FORWISS} -- Institute for Software Systems in Technical Applications of Computer Science, University of Passau\newline
+  Joint project KISSMe3D (funded by the Free State of Bavaria) on modeling and Artificial Intelligence for improved sensor systems in 3D measurement technology, in collaboration with Micro-Epsilon Messtechnik and Landshut University of Applied Sciences: data-driven modeling of sensor properties and automated calibration of \href{https://www.research-in-bavaria.de/research-news/details/the-journey-to-a-self-learning-measuring-system}{self-learning optical 3D measurement systems}}
+\entry{Dec 2018 -- Mar 2021}{\textbf{Student Research Assistant}, FORWISS, University of Passau\newline
+  Prototype testing in Python; evaluation of machine learning algorithms for specific image processing tasks; use of Python libraries such as TensorFlow, PyTorch, NumPy, OpenCV, and pandas; familiarization with C++; development of algorithms for .STL files within the project VALIDAD (validation of additive manufacturing techniques for metal processing)}
+\entry{Aug 2017 -- Mar 2018}{\textbf{Working Student (Full-Stack Web Development)}, msg systems AG, Passau\newline
+  Familiarization with TypeScript and JavaScript, MongoDB, ExpressJS, Angular, NodeJS, and GitLab; gained expertise in standard software for ideation; built knowledge in cloud development (Continuous Integration and Delivery); supported the implementation, debugging, and testing of requirements for an innovation management web application; gained practical experience with agile software development (Scrum)}
+\entry{Oct 2016 / Oct 2017}{\textbf{Tutor} in Mathematics preparatory courses for the winter semesters 2016/17 and 2017/18, Chair of Applied Mathematics, University of Passau}
+
+\section{Teaching and Supervision}
+\entry{Summer 2026}{\textbf{KI-28 KI-Projekt / AIN-B-28 AI Project} (B.Sc. Artificial Intelligence / B.Sc. Applied Computer Science), THD}
+\entry{Summer 2025}{\textbf{KI-28 KI-Projekt / AIN-B-28 AI Project} (B.Sc. Artificial Intelligence / B.Sc. Applied Computer Science), THD\newline
+  First supervisor of bachelor's thesis: ``Anchor Calculation in Deep Learning Signal Detection''}
+\entry{Winter 2024/2025}{\textbf{KI-25 Praxismodul / KI-5103 Praxisergänzende Vertiefung 2 -- AIN-B-25 Internship-Accompanying Course 2}, THD\newline
+  Co-organized a hackathon together with Continental Automotive GmbH (2025)}
+\entry{Summer 2024}{\textbf{KI-28 KI-Projekt / AIN-B-28 AI Project} (B.Sc. Artificial Intelligence / B.Sc. Applied Computer Science), THD (4 SWS)\newline
+  Industry-linked student projects (partners incl. ZVK GmbH, AVS Römer GmbH \& Co. KG)\newline
+  Second supervisor of master's thesis: ``Cybersecurity domain ChatBot based on a fine-tuned open-source Large Language Model''}
+
+\section{Publications}
+\begin{itemize}[leftmargin=1.2em,itemsep=3pt,topsep=0pt]
+\item Nowzad, A., Schötz, M., Königshof, H., \me, et al. (23 authors). \href{https://openreview.net/forum?id=Z0kvtOVFE0}{jbDATA -- A Collaborative Framework for Automatic Curation and Creation of a Dataset for AI Functions in Autonomous Driving}. \emph{CDEL Workshop, ECCV}, 2026.
+\item \me, Folz, J., Savaliya, G., Vidanalage, M. D., Heigl, M., \& Schramm, M. \href{https://arxiv.org/abs/2603.27817}{Towards Context-Aware Image Anonymization with Multi-Agent Reasoning}. \emph{CVPR Workshops}, 2026, pp. 11114--11123.
+\item Savaliya, G., \me, Subedi, A., Heigl, M., \& Schramm, M. \href{https://arxiv.org/abs/2602.04927}{PriMod4AI: Lifecycle-Aware Privacy Threat Modeling for AI Systems using LLM}. \emph{NDSS LAST-X Workshop}, 2026.
+\item \me, Shoeb, Y., Nowzad, A., Heigl, M., Bally, F., \& Schramm, M. \href{https://doi.org/10.1109/ITSC60802.2025.11423064}{Following the Clues: Experiments on Person Re-ID Using Cross-Modal Intelligence}. \emph{IEEE ITSC}, 2025, pp. 225--232.
+\item Folz, J., Vidanalage, M. D., \me, Almaini, A., Heigl, M., Fiala, D., \& Schramm, M. \href{https://doi.org/10.1109/ACCESS.2025.3563309}{Scoring System for Quantifying the Privacy in Re-Identification of Tabular Datasets}. \emph{IEEE Access}, vol. 13, 2025, pp. 75727--75743.
+\item \me, Wilhelm, S., Heigl, M., \& Schramm, M. \href{https://doi.org/10.1007/978-3-031-83472-1_9}{ClustEm4Ano: Clustering Text Embeddings of Nominal Textual Attributes for Microdata Anonymization}. \emph{IDEAS 2024}, LNCS vol. 15511, Springer, 2025, pp. 122--137.
+\item \me, Folz, J., März, E., Guggumos, J., Heigl, M., Buchner, B., \& Schramm, M. \href{https://doi.org/10.3390/info14090487}{Anonymization Procedures for Tabular Data: An Explanatory Technical and Legal Synthesis}. \emph{Information}, 14(9), 487, 2023.
+\item \me, \& Forster, B. Curvature -- A Comparison of the MDCA and the $\lambda$-MDCA Estimator. \emph{IEEE ISBI}, 2019, p. 1848.
+\end{itemize}
+
+\section{Theses}
+\entry{2021}{\textbf{Master's thesis:} \emph{Shear and Scatter Operations in Deep Convolutional Neural Networks}. Chair of Mathematics with a Focus on Digital Image Processing, University of Passau}
+\entry{2018}{\textbf{Bachelor's thesis:} \emph{Mehrgitterkonvergenz von gewichteten Krümmungsschätzern} (Multigrid Convergence of Weighted Curvature Estimators). Chair of Applied Mathematics, University of Passau}
+
+\section{Language Skills}
+\entry{German}{Native language}
+\entry{English}{Business fluent in spoken and written\newline
+  M.Sc. Computational Mathematics program completely in English, FFA English Advanced Modules 1 and 2 (B.Sc. Mathematics), English for Engineers (B.Eng. Mechanical Engineering)}
+
+\end{document}
