@@ -5,11 +5,11 @@ class: about
 ---
 
 I am a Research Assistant and Doctoral Student at the **Deggendorf Institute of
-Technology (THD)**, based at the **Institute ISACS**. I have a background in
+Technology (THD)**, based at the **Institute ISACS**. I have been working at THD
+since December 2022 and started my PhD studies in 2024. I have a background in
 Mathematics and Computer Science. My work sits at the intersection of privacy
 and machine learning, covering both AI for cybersecurity and the security of AI
-systems. I focus on keeping data useful while protecting individuals. I started
-my PhD studies in 2024.
+systems. I focus on keeping data useful while protecting individuals.
 
 Since March 2024, I have also been a freelance lecturer for the "AI Project"
 course in the Artificial Intelligence Bachelor's program at THD, teaching the
