@@ -8,8 +8,9 @@ Ich forsche und promoviere an der **Technischen Hochschule Deggendorf (THD)**, a
 **Institute for Secure, Autonomous and Connected Systems (ISACS)**. An der THD
 arbeite ich seit Dezember 2022, meine Promotion habe ich 2024 begonnen. Mein
 fachlicher Hintergrund liegt in Mathematik und Informatik. Meine Arbeit
-verbindet Datenschutz und maschinelles Lernen und umfasst sowohl KI für die
-Cybersicherheit als auch die Sicherheit von KI-Systemen. Mein Ziel ist es, Daten
+verbindet Datenschutz und KI, insbesondere große Sprachmodelle (LLMs) und große
+Vision-Language-Modelle (LVLMs). Sie umfasst sowohl KI für die Cybersicherheit
+als auch die Sicherheit von KI-Systemen. Mein Ziel ist es, Daten
 nutzbar zu halten und zugleich die Menschen dahinter zu schützen.
 
 Ich gehöre zur Forschungsgruppe
@@ -20,7 +21,7 @@ Fahrzeuge und andere eingebettete Systeme vor Cyberbedrohungen zu schützen. Ihr
 Arbeit umfasst Schutz, Erkennung und Reaktion, einschließlich der KI-gestützten
 Erkennung von Angriffen im Netzwerkverkehr.
 
-Meine publikationsbasierte Dissertation trägt den Titel *Privacy-Enhancing
+Meine publikationsbasierte Dissertation trägt den vorläufigen Titel *Privacy-Enhancing
 Technologies for the Generation of Open Data in a Multimodal Text and Image
 Context*{: lang="en"}. Betreut wird sie von Prof.&nbsp;Dr.&nbsp;Michael Heigl und
 Prof.&nbsp;Dr.&nbsp;Martin Schramm.
@@ -50,20 +51,13 @@ Frühere Stationen:
   Schwerpunktmodulgruppe: Analysis, Numerik und Approximationstheorie.
 - **B.Sc. Mathematik**, Universität Passau, 2015–2019, Nebenfach: Informatik.
 
-## Ausgewählte Publikationen {#selected-publications}
+## Ausgewählte Publikation {#selected-publications}
 
 - **[Towards Context-Aware Image Anonymization with Multi-Agent Reasoning](https://arxiv.org/abs/2603.27817){: lang="en"}**
   (CVPR Workshops 2026, [Code](https://github.com/RAufschlaeger/CAIAMAR)).
   CAIAMAR nutzt drei kooperierende Agenten, um kontextabhängige
   personenbezogene Informationen in Straßenaufnahmen zu finden und zu
-  anonymisieren. Das Risiko einer Re-Identifikation von Personen sinkt auf
-  CUHK03-NP um 73&nbsp;% gegenüber der Baseline.
-- **[Following the Clues: Experiments on Person Re-ID Using Cross-Modal Intelligence](https://arxiv.org/abs/2507.01504){: lang="en"}**
-  (IEEE ITSC 2025, [Code](https://github.com/RAufschlaeger/cRID)).
-  cRID erkennt in Bildern von Fußgängern Hinweise, die sich in Worten
-  beschreiben lassen und eine Person auch über ihr Gesicht hinaus
-  identifizieren können. Das verbessert die Re-Identifikation über Datensätze
-  hinweg, insbesondere von Market-1501 zu CUHK03-NP.
+  anonymisieren.
 
 Zu [allen Publikationen](./publications.html).
 
@@ -71,6 +65,8 @@ Zu [allen Publikationen](./publications.html).
 
 <ul class="tag-list">
   <li>Privacy-Enhancing Technologies</li>
+  <li>Große Sprachmodelle</li>
+  <li>Vision-Language-Modelle</li>
   <li>KI-Sicherheit</li>
   <li>Agentische KI</li>
   <li>Multimodale KI</li>

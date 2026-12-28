@@ -1,8 +1,8 @@
 title: Robert Aufschläger
 description: >-
   Research assistant and doctoral student at the Deggendorf Institute of
-  Technology, working on Privacy-Preserving Machine Learning, Open Data,
-  and Synthetic Data.
+  Technology, working on privacy, large language and vision-language models,
+  open data and synthetic data.
 url: "https://raufschlaeger.github.io"
 lang: en
 
@@ -11,7 +11,7 @@ lang: en
 author:
   name: Robert Aufschläger
   avatar: "1729421334786.jpg"
-  bio: "Research assistant & doctoral student working on privacy and machine learning."
+  bio: "Research assistant & doctoral student working on privacy and AI security."
   employer: "Deggendorf Institute of Technology"
   location: "Deggendorf, Germany"
   email: "robert.aufschlaeger@th-deg.de"
@@ -34,9 +34,9 @@ nav:
 de:
   description: >-
     Forschung und Promotion an der Technischen Hochschule Deggendorf zu
-    datenschutzfreundlichem maschinellem Lernen, offenen Daten und
-    synthetischen Daten.
-  bio: "Forschung und Promotion zu Datenschutz und maschinellem Lernen."
+    Datenschutz, großen Sprach- und Vision-Language-Modellen, offenen Daten
+    und synthetischen Daten.
+  bio: "Forschung und Promotion zu Datenschutz und KI-Sicherheit."
   employer: "Technische Hochschule Deggendorf"
   location: "Deggendorf, Deutschland"
   nav:

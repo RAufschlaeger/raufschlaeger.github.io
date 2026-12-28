@@ -9,8 +9,9 @@ Technology (THD)**, based at the **Institute for Secure, Autonomous and Connecte
 Systems (ISACS)**. I have been working at THD since December 2022 and started my
 PhD studies in 2024. I have a background in
 Mathematics and Computer Science. My work sits at the intersection of privacy
-and machine learning, covering both AI for cybersecurity and the security of AI
-systems. I focus on keeping data useful while protecting individuals.
+and AI, especially large language models (LLMs) and large vision-language models
+(LVLMs). It covers both AI for cybersecurity and the security of AI systems. I
+focus on keeping data useful while protecting individuals.
 
 I am part of the research group
 [Digital Security and Trustworthy Technologies](https://www.th-deg.de/research-groups/disect).
@@ -20,9 +21,10 @@ and other embedded systems against cyber threats. Its work covers protection,
 detection and reaction, including AI-based detection of attacks in network
 traffic.
 
-My publication-based dissertation is titled *Privacy-Enhancing Technologies for
-the Generation of Open Data in a Multimodal Text and Image Context*. It is
-supervised by Prof. Dr. Michael Heigl and Prof. Dr. Martin Schramm.
+My publication-based dissertation is provisionally titled *Privacy-Enhancing
+Technologies for the Generation of Open Data in a Multimodal Text and Image
+Context*. It is supervised by Prof. Dr. Michael Heigl and Prof. Dr. Martin
+Schramm.
 
 Since March 2024, I have also been a freelance lecturer for the "AI Project"
 course in the Artificial Intelligence Bachelor's program at THD, teaching the
@@ -49,18 +51,12 @@ Previously:
   module group: Analysis, Numerics and Approximation Theory.
 - **B.Sc. Mathematics**, University of Passau, 2015–2019, subsidiary subject: Informatics.
 
-## Selected publications
+## Selected publication {#selected-publications}
 
 - **[Towards Context-Aware Image Anonymization with Multi-Agent Reasoning](https://arxiv.org/abs/2603.27817)**
   (CVPR Workshops 2026, [code](https://github.com/RAufschlaeger/CAIAMAR)).
   CAIAMAR uses three cooperating agents to find and anonymize
-  context-dependent personal information in street-level images. It reduces
-  person re-identification risk on CUHK03-NP by 73% compared with the baseline.
-- **[Following the Clues: Experiments on Person Re-ID Using Cross-Modal Intelligence](https://arxiv.org/abs/2507.01504)**
-  (IEEE ITSC 2025, [code](https://github.com/RAufschlaeger/cRID)).
-  cRID detects clues in pedestrian images that can be described in words and
-  can identify a person beyond their face. It improves re-identification across
-  datasets, notably from Market-1501 to CUHK03-NP.
+  context-dependent personal information in street-level images.
 
 See [all publications](./publications.html).
 
@@ -68,6 +64,8 @@ See [all publications](./publications.html).
 
 <ul class="tag-list">
   <li>Privacy-Enhancing Technologies</li>
+  <li>Large Language Models</li>
+  <li>Vision-Language Models</li>
   <li>AI Security</li>
   <li>Agentic AI</li>
   <li>Multimodal AI</li>
